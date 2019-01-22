@@ -1,1 +1,1 @@
-**Welcome to the BigDataLearning wiki!**
+**Welcome to the big data learning wiki!**
