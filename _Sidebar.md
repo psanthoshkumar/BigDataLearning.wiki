@@ -1,4 +1,4 @@
-* [home](https://github.com/psanthoshkumar/BigDataLearning/wiki)
+[home](https://github.com/psanthoshkumar/BigDataLearning/wiki)
 
 **Get starting learning Big Data**
 
